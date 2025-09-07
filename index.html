@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WDD 131 – Fundamentos de la Web dinámica – Jose Maria Sanabria</title>
+  <meta name="description" content="WDD 131 – Fundamentos Web Dinámicos. Jose Maria Sanabria. Página de inicio con enlaces, tarjetas de contenido y práctica de HTML, CSS y JavaScript.">
+  <meta name="author" content="Jose Maria Sanabria">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/base.css">
+
+  <!-- JS -->
+  <script src="scripts/getdates.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>WDD 131: Dynamic Web Fundamentals - <span class="highlight">Jose Maria Sanabria</span></h1>
+    <nav>
+      <a href="https://www.linkedin.com/">LinkedIn</a>
+      <a href="https://byupw.instructure.com/">Canvas</a>
+      <a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=spa&id=p7#p7">Scripture</a>
+      <a href="#">Final Project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card about">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>My name is Jose and I live in Córdoba, Argentina. I enjoy learning about technology and working on web development projects. My family is very important to me and I love sharing time with them. I also enjoy sports and discovering new places.</p>
+          <h3>Córdoba, Argentina</h3>
+          <div class="city">
+            <img src="images/cordoba-flag.jpg" alt="Flag of Córdoba">
+            <p><em>Official Flag of Córdoba</em></p>
+            <p>Córdoba is one of the main provinces of Argentina. It is known for its sierras, universities, and cultural life. It is a hub for tourism, innovation, and history.</p>
+          </div>
+        </div>
+        <img class="profile" src="images/perfil.jpg" alt="Photo of Jose Maria Sanabria">
+      </div>
+    </section>
+
+    <section class="card resources">
+      <h2>Web Dev Resources</h2>
+      <ul>
+        <li><a href="https://dev.to/">Dev.to Community</a></li>
+        <li><a href="https://www.smashingmagazine.com/">Smashing Magazine</a></li>
+        <li><a href="https://css-tricks.com/">CSS Tricks</a></li>
+        <li><a href="https://www.w3schools.com/">W3 Schools</a></li>
+        <li><a href="https://www.udemy.com/">Udemy</a></li>
+        <li><a href="https://placeholder.com/">Image Placeholder</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> 🌸 Jose Maria Sanabria 🌸 Córdoba, Argentina</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>

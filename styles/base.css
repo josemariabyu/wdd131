@@ -1,0 +1,141 @@
+/* General */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fdfdfd;
+  color: #222;
+}
+
+header {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+header h1 {
+  margin: 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+header .highlight {
+  color: #f0c000;
+  font-weight: bold;
+}
+
+nav {
+  background: #333;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0.5rem 0;
+}
+
+nav a:hover {
+  background: #f0c000;
+  color: #006466;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+}
+
+/* Main Layout */
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.card h2 {
+  background: #003366;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 6px;
+  margin: -1rem -1rem 1rem -1rem;
+  text-align: center;  
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* About Me section */
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+main {
+  margin-top: 2.5rem; /* un poquito más que ahora */
+}
+
+.about-grid img.profile {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.city {
+  margin-top: 1rem;
+  border-top: 1px solid #999;
+  padding-top: 0.5rem;
+}
+
+.city img {
+  width: 150px;
+  border-radius: 4px solid #ccc;
+}
+
+/* Resources */
+.resources ul {
+  list-style: disc inside;
+  padding-left: 1rem;
+}
+
+.resources li {
+  margin: 0.5rem 0;
+}
+
+.resources a {
+  color: #003366;
+  text-decoration: none;
+}
+
+.resources a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #003366;
+  color: white;
+  padding: 1rem;
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
+
+footer #lastModified {
+  color: #f0c000;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
