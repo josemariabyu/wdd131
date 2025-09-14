@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Temple Album - WDD 131 Dynamic Web Fundamentals by Jose Maria Sanabria">
+  <meta name="author" content="Jose Maria Sanabria">
+  <title>Temple Album - WDD 131</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/temples.css">
+  <link rel="stylesheet" href="styles/temples-large.css">
+
+  <!-- JS -->
+  <script src="scripts/temples.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Temples of Argentina</h1>
+    <button id="menu-toggle" aria-label="Menu">&#9776;</button>
+    <nav id="nav-menu">
+      <a href="index.html">Home</a>
+      <a href="#">Old</a>
+      <a href="#">New</a>
+      <a href="#">Large</a>
+      <a href="#">Small</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Temples Around the World</h1>
+    <section class="gallery">
+      <figure>
+        <img src="images/temple-placeholder.jpg" alt="Temple Buenos Aires">
+        <figcaption>Buenos Aires</figcaption>
+      </figure>
+      <figure>
+        <img src="images/temple-cordoba.jpg" alt="Temple Cordoba">
+        <figcaption>Cordoba</figcaption>
+      </figure>
+      <figure>
+        <img src="images/temple-salta.jpg" alt="Temple 3">
+        <figcaption>Salta</figcaption>
+      </figure>
+      <figure>
+        <img src="images/temple-mendoza.jpg" alt="Temple 4">
+        <figcaption>Mendoza</figcaption>
+      </figure>
+      <figure>
+        <img src="images/temple-Bahia Blanca.jpg" alt="Temple 5">
+        <figcaption>Bahia Blanca</figcaption>
+      </figure>
+      <figure>
+        <img src="images/temple-Ciudad de Buenos Aires.jpg" alt="Temple 6">
+        <figcaption>Ciudad de Buenos Aires</figcaption>
+      </figure>
+      <figure>
+        <img src="images/temple-Rosario.jpg" alt="Temple 7">
+        <figcaption>Rosario</figcaption>
+      </figure>
+      <figure>
+        <img src="images/temple-placeholder.jpg" alt="Temple 8">
+        <figcaption>Temple 8</figcaption>
+      </figure>
+      <figure>
+        <img src="images/temple-placeholder.jpg" alt="Temple 9">
+        <figcaption>Temple 9</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      &copy; <span id="currentyear"></span> ⚽ Jose Maria Sanabria ⚽ Córdoba, Argentina
+    </p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>
