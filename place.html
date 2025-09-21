@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Córdoba, Argentina</title>
+  <link rel="stylesheet" href="styles/place.css">
+  <script src="scripts/place.js" defer></script>
+</head>
+<body>
+  <section class="hero">
+    <h1>Córdoba, Argentina</h1>
+
+        <!-- Imagen responsiva -->
+    <picture>
+      <!-- versión mobile (pantallas chicas) -->
+      <source srcset="images/cordoba-small.webp" media="(max-width: 600px)">
+      <!-- versión tablet/desktop -->
+      <source srcset="images/cordoba-large.webp" media="(min-width: 601px)">
+      <!-- fallback (por si no soporta webp) -->
+      <img src="images/cordoba.jpg" alt="Paisaje de Córdoba">
+    </picture>
+    <img src="images/cordoba.jpg" alt="Paisaje de Córdoba">
+
+    <div class="data">
+      <h2>Sobre Córdoba</h2>
+      <ul>
+        <li><strong>Área:</strong> 165,321 km²</li>
+        <li><strong>Población:</strong> 3,308,876</li>
+        <li><strong>Capital:</strong> Ciudad de Córdoba</li>
+        <li><strong>Idioma:</strong> Español</li>
+        <li><strong>Moneda:</strong> Peso Argentino (ARS)</li>
+        <li><strong>Zona horaria:</strong> UTC-3</li>
+        <li><strong>Código telefónico:</strong> +54 351</li>
+        <li><strong>Dominio:</strong> .ar</li>
+      </ul>
+    </div>
+
+    <div class="weather">
+      <h2>Weather ⛅</h2>
+      <p>Temperatura: <span id="temp">8</span> °C</p>
+      <p>Viento: <span id="wind">12</span> km/h</p>
+      <p>Sensación térmica: <span id="windchill">--</span></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> ⚽ Jose Maria Sanabria ⚽ Córdoba, Argentina</p>
+    <p>Última Modificación: <span id="lastModified"></span></p>
+  </footer>
+</body>
+</html>
