@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Site Plan - Cordoba Viva</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary: #1c81d3;       /* headings, header */
+      --accent: #c62828;        /* buttons, highlights */
+      --muted: #f3f6f9;         /* background */
+      --card: #ffffff;          /* card background */
+      --text: #222;             /* main text */
+      --accent-2: #1b9aa6;      /* secondary accent */
+    }
+
+    body{
+      margin:0;
+      font-family: "Roboto", Arial, sans-serif;
+      background: var(--muted);
+      color:var(--text);
+      line-height:1.5;
+    }
+
+    header{
+      background:var(--primary);
+      color:white;
+      padding:1rem;
+      text-align:center;
+    }
+
+    h1,h2,h3{
+      font-family:"Montserrat", sans-serif;
+    }
+
+    main{
+      max-width:900px;
+      margin:1.5rem auto;
+      padding:0 1rem;
+    }
+
+    section{
+      background:var(--card);
+      padding:1rem;
+      border-radius:8px;
+      margin-bottom:1rem;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .color-sample{
+      display:flex;
+      align-items:center;
+      margin-bottom:0.5rem;
+    }
+    .swatch{
+      width:60px;height:40px;border-radius:6px;margin-right:0.5rem;
+    }
+
+    .wireframes{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:1rem;
+    }
+    .wireframe{
+      border:2px dashed #ccc;
+      border-radius:8px;
+      padding:1rem;
+      text-align:center;
+      font-size:0.9rem;
+    }
+
+    footer{
+      text-align:center;
+      font-size:0.9rem;
+      color:#555;
+      margin-top:1rem;
+      padding:1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Viva Cordoba — Tourism & Experiences</h1>
+    <p>Proposed domain: <code>cordobaviva.org</code> (optional)</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Site Name</h2>
+      <p><strong>Córdoba Viva</strong> — This name was chosen because it highlights the cultural richness and natural beauty of Córdoba, Argentina. It is easy to remember and connects directly with the purpose of the site: to share the lively experiences of Córdoba.</p>
+    </section>
+
+    <section>
+      <h2>Site Purpose</h2>
+      <p>The purpose of this website is to provide a hub of tourist information about Córdoba, Argentina. It will showcase natural landscapes, cultural and historical attractions, gastronomy, festivals, and practical travel tips. The goal is to help both locals and visitors plan memorable experiences in the region.</p>
+    </section>
+
+    <section>
+      <h2>Scenarios</h2>
+      <ul>
+        <li>“I am visiting Córdoba for 3 days — what are the must-see attractions?”</li>
+        <li>“Where can I try the best traditional food in Córdoba?”</li>
+        <li>“What festivals are happening this month and how can I participate?”</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Color Schema</h2>
+      <div class="color-sample">
+        <div class="swatch" style="background:var(--primary)"></div>
+        <p>Primary (#0b4f86): used for headings, navigation, and header background.</p>
+      </div>
+      <div class="color-sample">
+        <div class="swatch" style="background:var(--accent)"></div>
+        <p>Accent (#c62828): used for buttons, highlights, and call-to-actions.</p>
+      </div>
+      <div class="color-sample">
+        <div class="swatch" style="background:var(--accent-2)"></div>
+        <p>Secondary Accent (#1b9aa6): used for sections like hero and highlighted cards.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Typography</h2>
+      <ul>
+        <li><strong>Montserrat</strong> — used for headings, titles, and navigation (bold, modern look).</li>
+        <li><strong>Roboto</strong> — used for body text, paragraphs, and descriptions (clean, easy to read).</li>
+      </ul>
+      <p>This document is already styled using these fonts.</p>
+    </section>
+
+    <section>
+      <h2>Wireframes</h2>
+      <div class="wireframes">
+        <div class="wireframe">
+          <h3>Mobile View</h3>
+          <p>[Hero Image + Title]</p>
+          <p>[Hamburger Menu]</p>
+          <p>[Cards: Attractions, Food, Festivals]</p>
+          <p>[Footer]</p>
+        </div>
+        <div class="wireframe">
+          <h3>Desktop View</h3>
+          <p>[Hero Banner across the top]</p>
+          <p>[Navigation Bar]</p>
+          <p>[Grid of cards for Attractions, Food, Festivals]</p>
+          <p>[Sidebar with Travel Tips]</p>
+          <p>[Footer]</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Website Planning Document — Córdoba Viva · <span id="year"></span>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
