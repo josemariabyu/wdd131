@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Review</title>
+  <link rel="stylesheet" href="styles/form.css">
+</head>
+<body>
+  <header>
+    Product Review
+  </header>
+
+  <main>
+    <form method="get" action="review.html">
+      <!-- Product Name -->
+      <label for="product">Product Name *</label>
+      <select id="product" name="product" required>
+        <option value="" disabled selected>Choose a Product ...</option>
+      </select>
+
+      <!-- Overall Rating -->
+      <label>Overall Rating *</label>
+      <div class="rating">
+        <input type="radio" id="rate1" name="rating" value="1" required>
+        <label for="rate1">★</label>
+        <input type="radio" id="rate2" name="rating" value="2">
+        <label for="rate2">★★</label>
+        <input type="radio" id="rate3" name="rating" value="3">
+        <label for="rate3">★★★</label>
+        <input type="radio" id="rate4" name="rating" value="4">
+        <label for="rate4">★★★★</label>
+        <input type="radio" id="rate5" name="rating" value="5">
+        <label for="rate5">★★★★★</label>
+      </div>
+
+      <!-- Date -->
+      <label for="install-date">Date of Installation *</label>
+      <input type="date" id="install-date" name="install-date" required>
+
+      <!-- Useful Features -->
+      <label>Which features did you find useful in the product?</label>
+      <small>(Check all that apply)</small>
+      <div class="checkbox-group">
+        <label><input type="checkbox" name="features" value="Durability"> Durability</label>
+        <label><input type="checkbox" name="features" value="Design"> Design</label>
+        <label><input type="checkbox" name="features" value="Performance"> Performance</label>
+        <label><input type="checkbox" name="features" value="Value"> Value for money</label>
+      </div>
+
+      <!-- Written Review -->
+      <label for="review">Written Review <small>(Optional)</small></label>
+      <textarea id="review" name="review"></textarea>
+
+      <!-- User Name -->
+      <label for="username">Your Name <small>(Optional)</small></label>
+      <input type="text" id="username" name="username">
+
+      <!-- Submit -->
+      <input type="submit" value="Post Review">
+    </form>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> ⚽ Jose Maria Sanabria ⚽ Córdoba, Argentina</p>
+    <p>Last Modified: <span id="lastModified"></span></p>
+  </footer>
+
+  <script src="scripts/form.js"></script>
+</body>
+</html>
