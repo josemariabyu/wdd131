@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Córdoba Viva: una guía para descubrir los tesoros naturales, culturales y gastronómicos de nuestra provincia.">
+  <title>Córdoba Viva</title>
+  <link rel="stylesheet" href="styles/styles.css">
+  <meta name="author" content="Jose María Sanabria">
+  <meta name="keywords" content="Turismo, Córdoba, Sierras, Gastronomía, Argentina, Naturaleza">
+  <meta name="robots" content="index, follow">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Córdoba Viva</h1>
+      <button id="menu-btn" aria-label="Abrir menú">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="proyect.html" class="active">Inicio</a></li>
+        <li><a href="atracciones.html">Atracciones</a></li>
+        <li><a href="gastronomia.html">Gastronomía</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/cordoba-montanas.jpg" alt="Montañas y río de Córdoba" loading="lazy">
+      <div class="hero-text">
+        <h2>Bienvenido a Córdoba Viva</h2>
+        <p>Descubrí los tesoros naturales, culturales y gastronómicos de nuestra provincia.</p>
+      </div>
+    </section>
+
+    <section class="destinos">
+      <h2>Destinos destacados</h2>
+      <div class="grid-destinos" id="destinos-container">
+        <!-- Los destinos se cargarán dinámicamente desde JS -->
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <h2>Suscribite a nuestro newsletter</h2>
+      <form id="newsletter-form">
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+        <input type="email" id="correo" name="correo" placeholder="Correo electrónico" required>
+        <button type="submit">Suscribirme</button>
+      </form>
+      <p id="mensaje" class="mensaje"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p id="lastModified"></p>
+    <p>© 2025 Córdoba Viva — Proyecto final WDD131</p>
+    <p>&copy; <span id="year"></span> ⚽ Jose Maria Sanabria ⚽ Córdoba, Argentina</p>
+    <a href="fuentes.html">Fuentes y créditos</a>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
